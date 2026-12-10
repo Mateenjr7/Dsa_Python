@@ -9,7 +9,7 @@ class Solution:
                 i += 1
                 nums[i] = nums[j]
                 res += 1
-
-            j += 1
+            else:
+               j += 1
 
         return res
